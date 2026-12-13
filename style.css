@@ -1,0 +1,113 @@
+body {
+  margin: 0;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  height: 90px;
+  background-color: #a86db0;
+}
+
+.logo img {
+  display: block;
+  height: 70px;
+}
+
+.menu-search {
+  width: 650px;
+  height: 45px;
+}
+
+.menu_search-input {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  padding: 0 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+}
+
+.banner img {
+  display: block;
+  width: 100%;
+  max-width: 1000px;
+  height: auto;
+  margin: 0 auto;
+}
+.main {
+  max-width: 1000px;
+  margin: 30px auto;
+}
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  width: 230px;
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+}
+
+.card h3 {
+  font-size: 16px;
+}
+
+.price {
+  color: #d92717;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+del {
+  color: gray;
+}
+.card {
+  cursor: pointer;
+  padding: 12px;
+  border-radius: 12px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* rê chuột vào: nổi lên */
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* bấm giữ chuột: nhún xuống */
+.card:active {
+  transform: translateY(0);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+.cart {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  margin: 0;
+  padding: 12px 18px;
+  border-radius: 30px;
+  background: #222;
+  color: #fff;
+}
+.products {
+  display: flex;
+  flex-wrap: nowrap;   /* không cho xuống dòng */
+  overflow-x: auto;    /* thiếu chỗ thì kéo ngang */
+  gap: 20px;
+  padding: 15px 10px;
+}
+
+.card {
+  flex: 0 0 230px;     /* giữ các ô rộng bằng nhau */
+}
